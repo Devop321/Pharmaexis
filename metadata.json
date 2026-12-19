@@ -1,0 +1,6 @@
+{
+  "name": "Pharmexis",
+  "description": "An offline-first pharmacological guide and drug database with precise dosage calculations and real-time Gemini AI, fully supporting both English and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

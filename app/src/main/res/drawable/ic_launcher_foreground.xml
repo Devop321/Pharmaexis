@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Medical Cross background shadow -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.15"
+        android:pathData="M 50,22 L 58,22 L 58,32 L 68,32 L 68,40 L 58,40 L 58,50 L 50,50 L 50,40 L 40,40 L 40,32 L 50,32 Z" />
+
+    <!-- Medical Cross -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 49,21 L 57,21 L 57,31 L 67,31 L 67,39 L 57,39 L 57,49 L 49,49 L 49,39 L 39,39 L 39,31 L 49,31 Z" />
+
+    <!-- Capsule Pill Left Half (Mint/Teal Accent) -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 40,74 C 30,74 22,66 22,56 C 22,46 30,38 40,38 L 54,38 L 54,74 Z" />
+
+    <!-- Capsule Pill Right Half (Pure White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 54,38 L 68,38 C 78,38 86,46 86,56 C 86,66 78,74 68,74 L 54,74 Z" />
+
+    <!-- Capsule Line divider and band -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M 53,38 L 55,38 L 55,74 L 53,74 Z" />
+        
+    <!-- High-tech shine -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M 32,46 Q 40,42 48,42 L 48,45 Q 38,45 34,49 Z" />
+</vector>
